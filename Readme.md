@@ -1,4 +1,4 @@
-Celebrate Hub
+Evnora
 
 A professional event planning and wedding management website built using:
 
